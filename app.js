@@ -44,7 +44,7 @@ document.querySelectorAll('[data-game]').forEach(button => {
     const game = experiences[button.dataset.game];
     // All content is the local, fixed project catalog. No user input is inserted.
     dialogContent.innerHTML = `<div class="modal-top"><p class="eyebrow">${game.label}</p><h2 id="dialog-title">${game.title}</h2><p>${game.intro}</p></div><div class="modal-gallery">${game.images.map(img => `<img src="${img.src}" alt="${img.alt}"${img.wide ? ' class="wide-preview"' : ''}>`).join('')}</div><p class="modal-caption">${game.caption}</p><div class="modal-details"><ul>${game.facts.map(fact => `<li>${fact}</li>`).join('')}</ul><p class="release-note">${game.note}</p></div>`;
-    const links = button.parentElement.querySelector('.store-links');
+    const links = button.closest('.game-card').querySelector('.store-links, .book-links');
     if (links) dialogContent.querySelector('.modal-top').append(links.cloneNode(true));
     gameDialog.dataset.theme = button.dataset.game;
     gameDialog.showModal();
