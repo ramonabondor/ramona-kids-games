@@ -187,3 +187,7 @@ body:has(dialog[open]){overflow:hidden}
 #game-dialog[data-theme="stories"]{border-color:#B9A2F2}#game-dialog[data-theme="stories"] .modal-gallery{background:#F3ECFF}
 #game-dialog[data-theme="puzzles"]{border-color:#E8CA73}#game-dialog[data-theme="puzzles"] .modal-gallery{background:#FFF9DF}
 #game-dialog[data-theme="discovery"]{border-color:#74D8B5}#game-dialog[data-theme="discovery"] .modal-gallery{background:#E9FCF5}
+
+.card-copy .store-links,.modal-top .store-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 12px;width:100%;margin:12px 0 0;font-size:14px;line-height:1.5;font-weight:700;color:var(--navy)}
+.store-links a{display:inline-flex;align-items:center;min-height:36px;text-decoration:underline;text-underline-offset:3px;color:var(--action,#5631A0)}
+.store-links a:hover{text-decoration-thickness:2px}

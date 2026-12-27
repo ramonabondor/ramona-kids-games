@@ -6,14 +6,14 @@
   <meta name="theme-color" content="#DFF5FF">
   <meta name="description" content="Color with Pico, solve a puzzle, or make a story starring your family. Preview Colorland Adventures, Animated Stories, PuzzlesKids, and Little World of Discovery.">
   <meta property="og:title" content="Ramona’s Little Worlds — Games & stories">
-  <meta property="og:description" content="Color with Pico, solve a puzzle, or make a story starring your family. Four apps in development. Preview them here.">
+  <meta property="og:description" content="Color with Pico, solve a puzzle, or make a story starring your family. Explore our games and stories.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://ramonabondor.github.io/ramona-kids-games/assets/hero-playtime.webp">
   <title>Ramona’s Little Worlds · Games & stories</title>
   <link rel="icon" type="image/svg+xml" href="assets/flower.svg">
   <link rel="preload" href="assets/nunito-900.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="app.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,7 +31,7 @@
           <h1 id="hero-title">What shall we <span>play today?<svg viewBox="0 0 430 27" aria-hidden="true"><path d="M8 19Q205-9 422 19"/></svg></span></h1>
           <p class="hero-description">Color with Pico, solve a puzzle, or make a story starring your family.</p>
           <a class="button primary" href="#worlds">Browse games & stories <span aria-hidden="true">→</span></a>
-          <p class="hero-note">Four apps in development. Preview them below.</p>
+          <p class="hero-note">Find Colorland Adventures on Google Play.</p>
         </div>
         <div class="hero-art"><img src="assets/hero-playtime.webp" width="1536" height="1024" alt="A smiling bunny, rainbow paintbrush, yellow puzzle piece, and purple storybook in a flower garden beneath a rainbow and smiling sun" fetchpriority="high"></div>
       </div>
@@ -48,11 +48,11 @@
       <div class="game-grid" id="game-list">
         <article class="game-card colorland" data-category="create" aria-labelledby="colorland-title">
           <div class="card-art"><img src="assets/card-colorland.webp" width="1024" height="1024" alt="Illustration of Pico, a smiling paintbrush with colorful bristles, in a flower garden" loading="lazy"></div>
-          <div class="card-copy"><h3 id="colorland-title">Colorland Adventures</h3><p class="age-badge">Ages 3–7</p><p class="card-description">Choose from 100 pictures, color with Pico, and save your pictures in your gallery.</p><button class="button app-button" type="button" data-game="colorland">Preview Colorland <span aria-hidden="true">→</span></button></div>
+          <div class="card-copy"><h3 id="colorland-title">Colorland Adventures</h3><p class="age-badge">Ages 3–7</p><p class="card-description">Choose from 100 pictures, color with Pico, and save your pictures in your gallery.</p><button class="button app-button" type="button" data-game="colorland">Preview Colorland <span aria-hidden="true">→</span></button><p class="store-links"><a href="https://play.google.com/store/apps/details?id=com.ramona.colorland">Get it on Google Play</a></p></div>
         </article>
         <article class="game-card stories" data-category="create" aria-labelledby="stories-title">
           <div class="card-art"><img src="assets/card-stories.webp" width="1024" height="1024" alt="Illustration of a purple storybook with stars, a moon, and a small castle" loading="lazy"></div>
-          <div class="card-copy"><h3 id="stories-title">Animated Stories</h3><p class="age-badge">For families</p><p class="card-description">Choose up to four characters and a theme. Make a 6–8 page storybook you can save as a PDF.</p><button class="button app-button" type="button" data-game="stories" aria-describedby="stories-title">How it works <span aria-hidden="true">→</span></button></div>
+          <div class="card-copy"><h3 id="stories-title">Animated Stories</h3><p class="age-badge">For families</p><p class="card-description">Choose up to four characters and a theme. Create a storybook with 6, 8, 10, or 12 pages and save it as a PDF.</p><button class="button app-button" type="button" data-game="stories" aria-describedby="stories-title">How it works <span aria-hidden="true">→</span></button><p class="store-links">On Amazon UK <a href="https://www.amazon.co.uk/gp/aw/d/B0HW31RL6Z?th=1">eBook</a> <a href="https://www.amazon.co.uk/dp/B0HWGWQ48Z?th=1">Paperback</a></p></div>
         </article>
         <article class="game-card puzzles" data-category="discover" aria-labelledby="puzzles-title">
           <div class="card-art"><img src="assets/card-puzzles.webp" width="1024" height="1024" alt="Illustration of a smiling yellow puzzle piece surrounded by colorful pieces" loading="lazy"></div>
@@ -63,7 +63,7 @@
           <div class="card-copy"><h3 id="discovery-title">Little World of Discovery</h3><p class="age-badge">Ages 2–6</p><p class="card-description">Try 50 levels across five worlds, from Rainbow Garden to My Amazing Body. Adjust the difficulty as you go.</p><button class="button app-button" type="button" data-game="discovery" aria-describedby="discovery-title">Preview the game <span aria-hidden="true">→</span></button></div>
         </article>
       </div>
-      <p class="collection-note"><span aria-hidden="true">✦</span> These apps are still in development. Download links will be added when they’re ready.</p>
+      <p class="collection-note"><span aria-hidden="true">✦</span> Colorland Adventures is on Google Play. The other three apps are still in development.</p>
     </section>
     <section class="families-section" id="families" aria-labelledby="families-title">
       <svg class="section-wave family-wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q130-28 300 24T640 28 1010 25 1440 23V64H0Z"/></svg>
@@ -78,9 +78,9 @@
     <section class="questions-section wrap" aria-labelledby="questions-title">
       <h2 id="questions-title">Questions from parents</h2>
       <div class="questions">
-        <details><summary>Where can we download the apps?<span aria-hidden="true">+</span></summary><p>They’re still in development. You can explore the previews here, and we’ll add official download links when the apps are ready.</p></details>
+        <details><summary>Where can we download the apps?<span aria-hidden="true">+</span></summary><p>Download <a href="https://play.google.com/store/apps/details?id=com.ramona.colorland">Colorland Adventures on Google Play</a>. The other apps are still in development.</p></details>
         <details><summary>Which app should we start with?<span aria-hidden="true">+</span></summary><p>Try PuzzlesKids for matching at ages 2–4, Little World of Discovery for activities at ages 2–6, or Colorland Adventures for coloring at ages 3–7. Animated Stories is for families to set up and read together.</p></details>
-        <details><summary>How does Animated Stories work?<span aria-hidden="true">+</span></summary><p>A grown-up chooses up to four characters and a theme to create a 6–8 page illustrated storybook. Books are kept in a private library and can be saved as PDFs. Optional MP4 video export depends on the final release setup.</p></details>
+        <details><summary>How does Animated Stories work?<span aria-hidden="true">+</span></summary><p>A grown-up chooses up to four characters and a theme to create an illustrated storybook with 6, 8, 10, or 12 pages. Books are kept in a private library and can be saved as PDFs. Optional MP4 video export depends on the final release setup.</p></details>
         <details><summary>Can we get in touch?<span aria-hidden="true">+</span></summary><p>Yes. Send questions about any of the apps to <a href="mailto:bondorramona17@gmail.com">bondorramona17@gmail.com</a>.</p></details>
       </div>
     </section>

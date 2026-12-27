@@ -7,13 +7,13 @@ const experiences = {
     images: [{src:'assets/colorland-play.png',alt:'Colorland painting interface with a circle canvas and colorful brush palette'}],
     facts: ['100 pictures across ten themed worlds.', 'Creative and Learning modes, 12 colors, and three brush sizes.', 'Save pictures in your private gallery and collect stickers in your album.', 'English, French, and Romanian. Designed for offline play.'],
     caption: 'Screenshot from the development build.',
-    note: 'Currently in development for Android. Official download links will be added when available.'
+    note: 'Available for Android.'
   },
   stories: {
     title: 'Animated Stories', label: 'CREATE & IMAGINE · FOR FAMILIES',
-    intro: 'Choose up to four characters and a theme, then create a 6–8 page illustrated storybook to read together or save as a PDF.',
+    intro: 'Create an illustrated storybook starring your family. Read it together or save it as a PDF.',
     images: [{src:'assets/storybook.svg',alt:'Decorative open-book illustration, not a product screenshot',wide:true}],
-    facts: ['Create a cast of up to four characters.', 'Choose a theme and make a story with six, seven, or eight pages.', 'Keep books in a private library and export a PDF to read together.', 'Optional MP4 video export depends on the release configuration.'],
+    facts: ['Create a cast of up to four characters.', 'Choose a theme and make a story with 6, 8, 10, or 12 pages.', 'Keep books in a private library and export a PDF to read together.', 'Optional MP4 video export depends on the release configuration.'],
     caption: 'Illustration of the storytelling idea; this is not a product screenshot.',
     note: 'Currently in development for web and Android. Grown-ups handle setup and any photo uploads in the storytelling app. This showcase does not accept uploads.'
   },
@@ -44,6 +44,8 @@ document.querySelectorAll('[data-game]').forEach(button => {
     const game = experiences[button.dataset.game];
     // All content is the local, fixed project catalog. No user input is inserted.
     dialogContent.innerHTML = `<div class="modal-top"><p class="eyebrow">${game.label}</p><h2 id="dialog-title">${game.title}</h2><p>${game.intro}</p></div><div class="modal-gallery">${game.images.map(img => `<img src="${img.src}" alt="${img.alt}"${img.wide ? ' class="wide-preview"' : ''}>`).join('')}</div><p class="modal-caption">${game.caption}</p><div class="modal-details"><ul>${game.facts.map(fact => `<li>${fact}</li>`).join('')}</ul><p class="release-note">${game.note}</p></div>`;
+    const links = button.parentElement.querySelector('.store-links');
+    if (links) dialogContent.querySelector('.modal-top').append(links.cloneNode(true));
     gameDialog.dataset.theme = button.dataset.game;
     gameDialog.showModal();
     gameDialog.scrollTop = 0;
