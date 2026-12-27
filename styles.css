@@ -119,7 +119,7 @@ dialog::backdrop{background:#182b58b3;backdrop-filter:blur(5px)}
 .modal-top{padding:35px 67px 25px 31px}
 .eyebrow{font-size:11px;font-weight:900;letter-spacing:.1em;color:#3B4C71}
 .modal-top h2{font-size:35px;margin-top:12px}
-.modal-top>p:last-child{font-size:15px;line-height:1.7;margin-top:15px;color:var(--muted)}
+.modal-top>h2+p{font-size:15px;line-height:1.7;margin-top:15px;color:var(--muted)}
 .modal-gallery{display:flex;justify-content:center;align-items:flex-start;gap:15px;background:var(--sky);padding:24px}
 .modal-gallery>img{height:340px;width:auto;max-width:48%;object-fit:contain;border-radius:13px;box-shadow:0 5px 20px #24345b15}
 .modal-gallery>img:only-child{max-width:100%}
